@@ -1,1 +1,1 @@
-student write
+student write read
